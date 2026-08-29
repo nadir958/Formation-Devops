@@ -1,0 +1,1 @@
+console.log("Projet Nadir initialisé avec succès.");
